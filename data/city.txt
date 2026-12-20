@@ -1,0 +1,47 @@
+16 26
+CMH_Hospital H
+Nur_Khan_Gate N
+Saddar_Bazaar N
+Committee_Chowk N
+Faizabad_Hub N
+Fazaia_Campus N
+Shifa_Hospital H
+G9_Markaz N
+Blue_Area N
+Centaurus_Mall N
+F8_Kachehri N
+PIMS_Hospital H
+Zero_Point N
+I8_Sector N
+DHA_Civic H
+Koral_Chowk N
+CMH_Hospital Nur_Khan_Gate 1.8
+Nur_Khan_Gate Saddar_Bazaar 2.4
+Saddar_Bazaar Committee_Chowk 2.1
+Committee_Chowk Faizabad_Hub 4.6
+Faizabad_Hub Fazaia_Campus 3.2
+Fazaia_Campus Shifa_Hospital 2.9
+Shifa_Hospital G9_Markaz 2.3
+G9_Markaz Blue_Area 3.1
+Blue_Area Centaurus_Mall 1.9
+Centaurus_Mall F8_Kachehri 2.5
+F8_Kachehri PIMS_Hospital 2.2
+PIMS_Hospital Zero_Point 2.7
+Zero_Point I8_Sector 3.4
+I8_Sector Faizabad_Hub 2.6
+Saddar_Bazaar DHA_Civic 6.5
+DHA_Civic Koral_Chowk 4.8
+Koral_Chowk Faizabad_Hub 5.4
+Nur_Khan_Gate Fazaia_Campus 3.8
+Committee_Chowk G9_Markaz 5.9
+Blue_Area F8_Kachehri 2.0
+Shifa_Hospital PIMS_Hospital 1.7
+Zero_Point Blue_Area 2.4
+I8_Sector Koral_Chowk 4.1
+DHA_Civic CMH_Hospital 7.2
+G9_Markaz Zero_Point 2.8
+F8_Kachehri G9_Markaz 2.6
+Centaurus_Mall Shifa_Hospital 3.3
+Committee_Chowk Blue_Area 6.2
+Nur_Khan_Gate Koral_Chowk 5.1
+PIMS_Hospital I8_Sector 4.5
